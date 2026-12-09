@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "started_at": "2026-12-08T16:06:06.490208+00:00",
-  "finished_at": "2026-12-08T16:06:14.510220+00:00",
+  "started_at": "2026-12-09T18:34:53.057942+00:00",
+  "finished_at": "2026-12-09T18:35:04.512935+00:00",
   "chunk_count": 67,
   "indexed": 67,
-  "duration_sec": 8.02,
+  "duration_sec": 11.455,
   "chunks_path": "/home/runner/work/mutual_fund_RAG/mutual_fund_RAG/data/processed/chunks.jsonl",
   "vector_db_path": "/home/runner/work/mutual_fund_RAG/mutual_fund_RAG/data/chroma",
   "error": null,
-  "workflow_run_id": "48100725074",
+  "workflow_run_id": "48374963745",
   "nav_snapshots": {
-    "HDFC Gold ETF Fund of Fund Direct Plan Growth": "NAV \u20b939.994 (as on 07-Dec-2026)",
-    "HDFC Large Cap Fund Direct Growth": "NAV \u20b91289.73 (as on 07-Dec-2026)",
-    "HDFC Mid Cap Fund Direct Growth": "NAV \u20b9233.531 (as on 07-Dec-2026)",
-    "HDFC Silver ETF FOF Direct Growth": "NAV \u20b926.0751 (as on 07-Dec-2026)",
-    "HDFC Small Cap Fund Direct Growth": "NAV \u20b9157.254 (as on 07-Dec-2026)"
+    "HDFC Gold ETF Fund of Fund Direct Plan Growth": "NAV \u20b939.8148 (as on 09-Dec-2026)",
+    "HDFC Large Cap Fund Direct Growth": "NAV \u20b91294.669 (as on 09-Dec-2026)",
+    "HDFC Mid Cap Fund Direct Growth": "NAV \u20b9234.93 (as on 09-Dec-2026)",
+    "HDFC Silver ETF FOF Direct Growth": "NAV \u20b925.6245 (as on 09-Dec-2026)",
+    "HDFC Small Cap Fund Direct Growth": "NAV \u20b9157.902 (as on 09-Dec-2026)"
   }
 }
