@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "started_at": "2026-12-12T20:16:05.968930+00:00",
-  "finished_at": "2026-12-12T20:16:15.946136+00:00",
+  "started_at": "2026-12-13T19:37:01.456811+00:00",
+  "finished_at": "2026-12-13T19:37:12.990800+00:00",
   "chunk_count": 66,
   "indexed": 66,
-  "duration_sec": 9.977,
+  "duration_sec": 11.534,
   "chunks_path": "/home/runner/work/mutual_fund_RAG/mutual_fund_RAG/data/processed/chunks.jsonl",
   "vector_db_path": "/home/runner/work/mutual_fund_RAG/mutual_fund_RAG/data/chroma",
   "error": null,
-  "workflow_run_id": "49020943456",
+  "workflow_run_id": "49154084735",
   "nav_snapshots": {
     "HDFC Gold ETF Fund of Fund Direct Plan Growth": "NAV \u20b939.3804 (as on 11-Dec-2026)",
     "HDFC Large Cap Fund Direct Growth": "NAV \u20b91300.145 (as on 11-Dec-2026)",
